@@ -507,7 +507,7 @@ for (String key : keys) {
 
 - 리팩토링 후 클래스 다이어그램
 
-![image-20201013170803752](images/image-20201013170803752.png)
+![image-20201013170803752](https://user-images.githubusercontent.com/35985636/96143785-66adfe80-0f3e-11eb-8366-cbd58c7ec4c0.png)
 
 - 리팩토링 코드
 
@@ -549,7 +549,7 @@ HttpResponseTest 코드는 HttpResponse를 통해 생성된 응답 데이터를 
 
 - 리팩토링 후 클래스 다이어그램
 
-![image-20201015231520258](images/image-20201015231520258.png)
+![image-20201015231520258](https://user-images.githubusercontent.com/35985636/96143869-82190980-0f3e-11eb-9912-aefdbcc89911.png)
 
 ### 클래스 다이어그램
 
